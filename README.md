@@ -1,2 +1,3 @@
-# solvexart-web-2
-solvexart-web 2
+# Solvexart Digital Marketing Agency
+
+A modern Next.js website for Solvexart.
